@@ -10,12 +10,12 @@ The GAMA plugin integrates new agent types and a new type of experimentation, ma
 
 The Unity package includes a set of prefabs that make it easy to build a virtual environment and link it to GAMA. It also includes tools for automatically importing and exporting geometries from/to GAMA.  
 
-* For the installation of the Unity plugin for GAMA, see [here](https://github.com/project-SIMPLE/gaml.extension.unity?tab=readme-ov-file#installation).
-* For the installation of the SIMPLE Unity template, see [here](https://github.com/project-SIMPLE/simple.template.unity?tab=readme-ov-file#installation)
+* For the installation of the Unity plugin for GAMA, see [here](https://github.com/project-SIMPLE/simple.toolchain/tree/2024-06/GAMA%20Plugin).
+* For the installation of the SIMPLE Unity template, see [here](https://github.com/project-SIMPLE/simple.toolchain/tree/2024-06/Unity%20Template)
 
 The GAMA plugin and Unity template include code examples to link GAMA and Unity, as well as 2 demos showing complete examples of virtual universes.
 
-The documentation concerning the running of models can be found [here](https://github.com/project-SIMPLE/documentation/wiki/Running-a-model-game).
+The documentation concerning the running of models can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/Running-a-model-game).
 ## Code Example models
 8 code examples are provided to illustrate the use of different functions: 
 * Send Receive Messages.gaml: shows how to send and receive a message from Unity. This model works with the "Assets/Scenes/Code Example/Send Receive Message" scene in the Unity template.
@@ -38,5 +38,5 @@ The documentation concerning the running of models can be found [here](https://g
 ## Tutorial
 We offer a complete tutorial to illustrate how to build a complete virtual environment with interactions from an existing GAMA model. In this tutorial, we start with the traffic model included in the GAMA model library. In this model, vehicles (car) travel on a road network from building to building. The greater the number of vehicles on a road relative to its capacity, the slower the vehicles will move along the road. In addition, each vehicle emits pollutants into the air. The VR version we propose in this tutorial allows you to navigate with a manager's view of the world and to close/open roads. 
 
-The tutorial can be found [here](https://github.com/project-SIMPLE/documentation/wiki/Tutorial-%E2%80%90-From-GAMA-model-to-Virtual-Universe-%E2%80%90-case-of-a-traffic-model)
+The tutorial can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-From-GAMA-model-to-Virtual-Universe-%E2%80%90-case-of-a-traffic-model)
 
