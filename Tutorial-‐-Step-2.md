@@ -25,7 +25,7 @@ In this tutorial, we will just add a new tag called "road" for the road agents.
 
 
 ## SkyViewPlayer
-In this tutorial, we'll be using the a game object to represent the player, which allows the player to move horizontally with the right joystick and vertically with the left. We will use the default value for this game object except for the movement speed. We will change  the movement speed to make it faster. To do this, inspect the "XR Origin (XR Rig)" game object inside the "SkyViewPlayer" game object and set the "Move Vertical" script speed to 10 and the "Move Horizontal" script speed to 20 and the rotation speed to 10. 
+In this tutorial, we'll be using the a game object to represent the player, which allows the player to move horizontally with the right joystick and vertically with the left. We will use the default value for this game object except for the movement speed. We will change  the movement speed to make it faster. To do this, inspect the "XR Origin (XR Rig)" game object inside the "SkyViewPlayer" game object and set the "Move Vertical" script speed to 20 and the "Move Horizontal" script speed to 20 and the rotation speed to 10. 
 
 <img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/SkyViewPlayer.png?raw=true" alt="SkyViewPlayer" width="1000"/>
 
