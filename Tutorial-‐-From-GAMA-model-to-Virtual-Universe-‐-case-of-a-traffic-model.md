@@ -6,10 +6,10 @@ This tutorial shows how to build a complete virtual environment with interaction
 
 
 ## Requirements
-* [GAMA 2024-7](https://github.com/gama-platform/gama/releases/tag/2024.07.0) and the [Unity Plugin for GAMA](https://github.com/project-SIMPLE/gaml.extension.unity). Information about the installation of the plugin can be found [here](https://github.com/project-SIMPLE/gaml.extension.unity?tab=readme-ov-file#from-gama)
-* Unity 2022.3.5f1 and the [Unity Simple template project](https://github.com/project-SIMPLE/simple.template.unity). Information about the installation and use of the template project can be found [here](https://github.com/project-SIMPLE/simple.template.unity?tab=readme-ov-file#installation).
+* [GAMA 2024-7](https://github.com/gama-platform/gama/releases/tag/2024.07.0) and the [Unity Plugin for GAMA](https://github.com/project-SIMPLE/gaml.extension.unity). Information about the installation of the plugin can be found [here](https://github.com/project-SIMPLE/simple.toolchain/tree/2024-06/GAMA%20Plugin#installation)
+* Unity 2022.3.5f1 and the [Unity Simple template project](https://github.com/project-SIMPLE/simple.toolchain/tree/2024-06/Unity%20Template). Information about the installation and use of the template project can be found [here](https://github.com/project-SIMPLE/simple.toolchain/tree/2024-06/Unity%20Template#installation).
 
 ## Steps
-1. [Generation of the basic GAMA model](https://github.com/project-SIMPLE/documentation/wiki/Tutorial-%E2%80%90-Step-1)
-2. [Creation of the Unity basic game](https://github.com/project-SIMPLE/documentation/wiki/Tutorial-%E2%80%90-Step-2)
-3. [Adding interactions](https://github.com/project-SIMPLE/documentation/wiki/Tutorial-%E2%80%90-Step-3)
+1. [Generation of the basic GAMA model](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-1)
+2. [Creation of the Unity basic game](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-2)
+3. [Adding interactions](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-3)
