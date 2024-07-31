@@ -2,9 +2,13 @@
 
 ## General overview
 
+This work is linked to the [SIMPLE Project ](https://project-simple.eu).
+
 In these pages we describe how to use the SIMPLE development environment to build a virtual universe and couple it to a GAMA model. 
 
 The development environment is made up of two distinct parts designed to work together: a plugin for GAMA (Unity plugin) and a package for Unity. 
+
+<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/Architecture.png?raw=true" alt="Architecture" width="1200"/>
 
 The GAMA plugin integrates new agent types and a new type of experimentation, making it easy to link with Unity. It also includes tools for automatically generating a VR version of an existing GAMA model. 
 
