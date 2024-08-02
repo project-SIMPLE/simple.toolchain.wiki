@@ -42,11 +42,12 @@ The documentation concerning the running of models can be found [here](https://g
 
 * Demo/Single Player Game/DemoModelVR.gaml: demonstration of a single-player VR experience. In this demo, the player can see cars and motorcycles sent by GAMA. Clicking on a car or motorcycle removes it from the simulation. The player can also see blocks. If the player clicks on a block, it turns red and becomes a hotspot (vehicles will try to drive near this hotspot). Finally, the player can see a tree (static_agent) and move it (grab). The tree's position will be updated accordingly in the GAMA simulation. This demonstration works with the Unity Template's "Assets/Scenes/Single Player Game/Main Scene" (Scenes to use: Startup Menu, IP Menu, Single Player Game/Main Scene).
 
-<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/MultiPlayerGame.gif?raw=true" alt="MultiPlayerGame" width="600"/>
+<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/SinglePlayerGame.gif?raw=true" alt="SinglePlayerGame" width="500"/>
 
 
 * Demo/Multi Player Game/RaceVR.gaml: demonstration of a multiplayer VR experience. In this demo, players have to collect as many tokens as possible (treasure chest) in a maze. The player who collects the most tokens is the winner. All the players are playing in the same environment and they can see the other players. Interactions between players and the environment are managed by GAMA. This demonstration works with the "Assets/Scenes/Multi Player Game/Main Scene" of the Unity model (Scenes to use: Startup Menu, IP Menu, Multi Player Game/Main Scene, End of Game Menu). 
 
+<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/MultiPlayerGame.gif?raw=true" alt="MultiPlayerGame" width="500"/>
 
 ## Tutorial
 We offer a complete tutorial to illustrate how to build a complete virtual environment with interactions from an existing GAMA model. In this tutorial, we start with the traffic model included in the GAMA model library. In this model, vehicles (car) travel on a road network from building to building. The greater the number of vehicles on a road relative to its capacity, the slower the vehicles will move along the road. In addition, each vehicle emits pollutants into the air. The VR version we propose in this tutorial allows you to navigate with a manager's view of the world and to close/open roads. 
