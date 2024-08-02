@@ -13,7 +13,7 @@ Using this tool requires to follow 4 steps:
 
 3. **Third step**: In Unity, "_GAMA menu_ -> _Export Geometries to GAMA_", define the parameter and click on **Export Geometries**
 
-<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/LoadGeometriesFromUnity - panel.png?raw=true" alt="LoadingGeometries - panel" width="1000"/>
+<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/LoadGeometriesFromUnity - Panel.png?raw=true" alt="LoadingGeometries - panel" width="1000"/>
 
 4. **Fourth step**: click « **Ok** » on the pop-up that appears and immediately add the player to the middleware. If you are too slow to add the player, it will be disconnected and the data will not be exported.
 
