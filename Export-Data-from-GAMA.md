@@ -1,5 +1,5 @@
-## Exporting Data from GAMA 
-The Unity template lets you import data from GAMA into Unity and use them to create gameobjects. It works in the same way as VR templates, with static data being sent: the user will need to define Unity properties in a GAMA model, and define which agents/geometries with which Unity properties she/he wishes to send data. The particularity of this tool is that it allows this import to be carried out from the Unity editor, thus preserving the geometries sent in the scene. 
+## Importing Data from GAMA 
+The Unity template allows you import data from GAMA into Unity and use them to create gameobjects. It works in the same way as VR templates, with static data being sent: the user will need to define Unity properties in a GAMA model, and define which agents/geometries with which Unity properties she/he wishes to send data. The particularity of this tool is that it allows this import to be carried out from the Unity editor, thus preserving the geometries sent in the scene. 
 
 
 <img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/ExportDataFromGAMAToUnity.png?raw=true" alt="ExportDataFromGAMAToUnity" width="1200"/>
