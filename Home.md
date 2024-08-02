@@ -10,11 +10,13 @@ In these pages we describe how to use the SIMPLE development environment to buil
 
 The development environment is made up of two distinct parts designed to work together: a plugin for GAMA (Unity plugin) and a package for Unity. 
 
-<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/Architecture.png?raw=true" alt="Architecture" width="1200"/>
+
 
 The GAMA plugin integrates new agent types and a new type of experimentation, making it easy to link with Unity. It also includes tools for automatically generating a VR version of an existing GAMA model. 
 
 The Unity package includes a set of prefabs that make it easy to build a virtual environment and link it to GAMA. It also includes tools for automatically importing and exporting geometries from/to GAMA.  
+
+<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/Architecture.png?raw=true" alt="Architecture" width="1200"/>
 
 * For the installation of the Unity plugin for GAMA, see [here](https://github.com/project-SIMPLE/simple.toolchain/tree/2024-06/GAMA%20Plugin).
 * For the installation of the SIMPLE Unity template, see [here](https://github.com/project-SIMPLE/simple.toolchain/tree/2024-06/Unity%20Template)
@@ -23,7 +25,7 @@ The GAMA plugin and Unity template include code examples to link GAMA and Unity,
 
 The documentation concerning the running of models can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/Running-a-model-game).
 ## Code Example models
-8 code examples are provided to illustrate the use of different functions: 
+9 code examples are provided to illustrate the use of different functions: 
 * Send Receive Messages.gaml: shows how to send and receive a message from Unity. This model works with the "Assets/Scenes/Code Example/Send Receive Message" scene in the Unity template.
 * Send Static data.gaml: Shows how to send static geometries/agents to Unity, i.e. agents/geometries that are only sent on initialization and not updated afterwards. This model works with the "Assets/Scenes/Code Example/Receive Static Data" scene in the Unity model.
 * Send Dynamic data.gaml: Shows how to dynamically send geometries/agents to Unity, i.e. whose location/geometry is sent back to Unity at each time step. This model works with the "Assets/Scenes/Code Example/Receive Dynamic Data" scene in the Unity model.
@@ -31,6 +33,7 @@ The documentation concerning the running of models can be found [here](https://g
 * Limit Player Movement.gaml: Show how to limit the player movement in Unity: enable/disable the player movement, building invisible walls, defining a specific teleportation area. It works with the Scene "Assets/Scenes/Code Example/Limit Player Movement" from the Unity Template
 * Send DEM.gaml: Show how to send a grid/matrix to Unity and modify it on the fly. It works with the Scene "Assets/Scenes/Code Example/Receive DEM Data" from the Unity Template.
 * Send Water data.gaml: Show how to send water data to Unity and modify it on the fly. It works with the Scene "Assets/Scenes/Code Example/Receive Water Data" from the Unity Template.
+* Manage Animation for Agents.gaml: Show how to manage the animation of an agent in Unity from GAMA. It works with the Scene "Assets/Scenes/Code Example/Manage Anmation for Agents" from the Unity Template.
 * Mutli player game.gaml: Show how to define a simple multi-player game, with interactions between the players, in Unity. It works with the Scene "Assets/Scenes/Code Example/Multi-player" from the Unity Template. 
  
 
