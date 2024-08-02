@@ -7,8 +7,8 @@
     3. [Step 3: Adding Interactions](Tutorial-%E2%80%90-Step-3)
 
 ## [SIMPLE Tools](SimpleTools)
-1. [Exporting data from GAMA to Unity](ExportDatafromGAMA)
-2. [Exporting data from Unity to GAMA](ExportDatafromUnity)
+1. [Exporting data from GAMA to Unity](Export-Data-from-GAMA)
+2. [Exporting data from Unity to GAMA](Export-Data-from-Unity)
   
 ## [Recipes](Recipes)
 1. [Running a VR Experience](Running-a-model-game)
