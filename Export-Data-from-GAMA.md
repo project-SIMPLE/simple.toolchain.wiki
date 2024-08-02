@@ -6,7 +6,7 @@ The Unity template lets you import data from GAMA into Unity and use them to cre
 
 Using this tool requires to follow 4 steps:
 
-1. **First step**: open the model « Template GAMA Model/Utilities/SendGeometriesToUnity.gaml », and modify it to select the data to send to Unity as well as the unity properties attached to them. All the geometries that will be sent to GAMA have to be added by using the **add_background_data_with_names** action.
+1. **First step**: open the model « Plugins models/LinkToUnity/Models/Utilities/SendGeometriesToUnity.gaml », and modify it to select the data to send to Unity as well as the unity properties attached to them. All the geometries that will be sent to GAMA have to be added by using the **add_background_data_with_names** action.
 
 <img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/LoadignGeometries - GAMA.png?raw=true" alt="LoadingGeometries - GAMA" width="900"/>
 
