@@ -18,6 +18,6 @@ Using this tool requires to follow 4 steps:
 
 4. **Fourth step**: click « **Ok** » on the pop-up that appears and immediately add the player to the middleware. If you are too slow to add the player, it will be disconnected and the data will not be imported.
 
-<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/LoadGeometriesFromUnity - popup.png?raw=true" alt="LoadGeometriesFromUnity - popup" width="300"/>
+<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/LoadingGeometries - popup.png?raw=true" alt="LoadGeometriesFromUnity - popup" width="300"/>
 
-<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/LoadGeometriesFromUnity - middleware.png?raw=true" alt="LoadGeometriesFromUnity - middleware" width="1200"/>
+<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/LoadingGeometries - middleware.png?raw=true" alt="LoadGeometriesFromUnity - middleware" width="1200"/>
