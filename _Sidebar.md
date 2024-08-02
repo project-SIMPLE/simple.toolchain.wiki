@@ -2,8 +2,8 @@
 
 ## [Tutorials](Tutorials)
 1. [From GAMA model to Virtual Universe](Tutorial-%E2%80%90-From-GAMA-model-to-Virtual-Universe-%E2%80%90-case-of-a-traffic-model)
-    1. [Step 1: Generation of the GAMA VR model](Tutorial-%E2%80%90-Step-1)
-    2. [Step 2: Creation of the Unity basic game](Tutorial-%E2%80%90-Step-2)
+    1. [Step 1: Generate the GAMA VR model](Tutorial-%E2%80%90-Step-1)
+    2. [Step 2: Create the Unity basic game](Tutorial-%E2%80%90-Step-2)
     3. [Step 3: Adding Interactions](Tutorial-%E2%80%90-Step-3)
 
 ## [SIMPLE Tools](SimpleTools)
