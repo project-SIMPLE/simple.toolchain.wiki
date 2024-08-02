@@ -1,9 +1,8 @@
 # Step 2: Creation of the Unity basic game
 
 ## Creation and setting of the project
-To start the creation of the Unity game, a first step consists in cloning or just downloading the [Simple template Unity, branch 2024-06](https://github.com/project-SIMPLE/simple.toolchain/tree/2024-06/Unity%20Template) and add it in the Unity Hub. You can then open it.  
+To start the creation of the Unity game, a first step consists in cloning or just downloading the [Simple template Unity](https://github.com/project-SIMPLE/simple.toolchain/archive/refs/heads/2024-06.zip) and add it in the Unity Hub (Unzip the file and add the contents of the "Unity Template" folder to the Unity Hub). You can then open it.  
 
-<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/download.png?raw=true" alt="Download" width="800"/>
 
 The first step consists in creating a new scene. In our case, we want to have a “decision maker” view from the sky. We will then create a new scene using the "Main Scene - Sky View Player" template. To create such a scene, first choose "New Scene" in the "File" Menu.
 
