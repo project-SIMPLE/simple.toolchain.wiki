@@ -2,6 +2,8 @@
 
 ## General overview
 
+<img src="https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/Resources/Images/FirstPageGAMAUnity.png?raw=true" alt="FirstPageGAMAUnity" width="1200"/>
+
 This work is linked to the [SIMPLE Project ](https://project-simple.eu).
 
 In these pages we describe how to use the SIMPLE development environment to build a virtual universe and couple it to a GAMA model. 
