@@ -20,7 +20,7 @@ To run the model/game from Unity, follow the following steps:
 
 ![](Build-setting.png)
 
-![Terminal - running the middleware](Resources/Images/Terminal - running the middleware.png)
+![Terminal - running the middleware](Resources/Images/Terminal_-_running_the_middleware.png)
 
 The middleware will open a new page ([http://localhost:8000](http://localhost:8000)) on your default web browser. if this page does not appear, just reload the page. 
 
