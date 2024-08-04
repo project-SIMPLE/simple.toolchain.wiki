@@ -25,7 +25,7 @@ To run the model/game from Unity, follow the following steps:
 The middleware will open a new page ([http://localhost:8000](http://localhost:8000)) on your default web browser. if this page does not appear, just reload the page. 
 
 You should then get this page:
-![](Resources/Images/Middleware - start.png?raw=true" alt="Middleware - start" width="1200"/>
+![Middleware - start](Resources/Images/Middleware_-_start.png)
 
 **2. Run GAMA**
 
@@ -34,35 +34,34 @@ This step can be done before step 1. In this case, the middleware is connected d
 **3. Connect GAMA to the middleware**
 
 On the middleware web page, click on "Try Connection". GAMA should after be connected (appearing in green).
-![Middleware - GAMA connected](Resources/Images/Middleware - GAMA connected.png)
+![Middleware - GAMA connected](Resources/Images/Middleware_-_GAMA_connected.png)
 
 **4. Launch the experiment**
 
 In GAMA, runs the experiment integrating the connection with Unity. As an example, we will run the experiment "vr_xp" of the model provided with GAMA's Unity plugin: "Plugin models/LinkToUnity/Models/Code Examples/Send Static data.gaml"
 
-![GAMA - run xp](Resources/Images/GAMA - run xp.png)
+![GAMA - run xp](Resources/Images/GAMA_-_run_xp.png)
 
 On the middleware web page, you should be able to see the status of the experiment in orange ("simulation paused")
-![Middleware - xp ok](Resources/Images/Middleware - xp ok.png)
+![Middleware - xp ok](Resources/Images/Middleware_-_xp_ok.png)
 
 **5. Push on the Unity Play button**
 
 Open the Scene that you want to run (it has to contain a Connection Manager and a Game manager). For example, in linked to the model "Send Static data.gaml" we will open in the "UnityVRTemplate" the Scene "Scenes/Code Examples/Receive Static Data". Then, clicks on the Play button.
  
-![Unity - Play](Resources/Images/Unity - Play.png)
-
+![Unity - Play](Resources/Images/Unity_-_Play.png)
 
 **6. Add the player**
 
 On the middleware web page, you should see the player trying to connect to the middleware in orange. Click the Add button to add it.
 
-![Middleware - player](Resources/Images/Middleware - player.png)
+![Middleware - player](Resources/Images/Middleware_-_player.png)
 
 The middleware should turn green and you will see the geometry sent by GAMA in Unity.
 
-![Middleware - ok](Resources/Images/Middleware - ok.png)
+![Middleware - ok](Resources/Images/Middleware_-_ok.png)
 
-![Result - Unity](Resources/Images/Resultat - Unity.png)
+![Result - Unity](Resources/Images/Resultat_-_Unity.png)
 
 ## From a headset 
 Connecting a headset to GAMA is the same as running Unity with GAMA. The only difference is the need to set the correct IP and build and export the application on the headset.
