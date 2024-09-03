@@ -15,92 +15,19 @@ Open the "Traffic and Pollution.gaml" model in the editor, then, select in the "
 ![MenuVR](Resources/Images/MenuVR.png)
 
 ### Page 1 - Define the general information to define the VR experiment
-#### Minimum duration of a cycle (in s)  
-_This represents the minimum time between two simulation steps. As GAMA will be sending information to Unity at each simulation step, setting a minimum value for this variable ensures that the Unity client doesn't receive too much information too quickly._
-
-
-In this tutorial, we will set the value to **0.1**.
-
 
 #### Main experiment
 _Name of the experiment, which will be extended to include a VR version._
 
 In this tutorial, we will extend the only experiment defined: **traffic**.
 
-![experiment](Resources/Images/WizardTutorialExperiment.png)
 
-### Page 2 - Define the information about the display
-#### Main display
-_Name of the display, which will be extended to include a VR version._
+#### Minimum duration of a cycle (in s)  
+_This represents the minimum time between two simulation steps. As GAMA will be sending information to Unity at each simulation step, setting a minimum value for this variable ensures that the Unity client doesn't receive too much information too quickly._
 
-In this tutorial, only we will extend the only display defined: **carte**.
+-
+In this tutorial, we will set the value to **0.1**.
 
-#### Display to hide
-_Displays that will not be displayed in the experiment._
-
-In this tutorial, we don't want to have the `carte` display, so it **must be checked**.  
-
-![display](Resources/Images/WizardTutorialDisplay.png)
-
-### Page 3 - Define the agents and Unity properties for the geometries to send 
-#### General information
-
-An important step is to describe how the entities (agents, geometries) will be sent to Unity, in particular how they will be represented in Unity and how the player will be able to interact with them. In the same way as for "aspects" in GAMA, it will be possible to define sets of properties that can then be assigned to agent species: for each agent species, you will be able to choose a way of sending it to Unity.
-
-Regarding the representation of entities, the tool allows them to be represented in 2 different ways: by their geometry (with optional 3D extrusion) and by a prefab already defined in Unity.
-  
-For interactions, it is possible to define whether the entity will have a physical existence in the world (collider), whether the player will be able to interact with it and how he or she will be able to interact: interaction by ray or possibility of catching the entity. Finally, it is possible to define whether Unity will send GAMA information on the entity's location (for example, if the player moves it).
-
-#### Definition of the building unity properties 
-In this tutorial, we want to send all building geometries to Unity without interaction. We therefore add a new property for this purpose.
-We have for that to fill the part _Defining a Unity property_: in the _name_ field, write "building". As we don't want to interact with the buildings, leave all _Interaction_ checkbox unchecked. For _Aspect_, as we want to represent building geometries and not use a prefab, leave _has a prefab_ unchecked. We want to give them a height of 10m and show them in black. So we need to fill the _height_ field with "10.0" and the _color_ field with "black". We will not use a particular material for these agents, so we let the _material_ field empty. Click then on the button "Add/Update".
-
-![buildingUP](Resources/Images/WizardTutorialBuildingUP.png)
-
-
-#### Definition of the road unity properties 
-In this tutorial, we want to send all road geometries to Unity with the possibility to interact with them (to let the player close roads by selecting them through the ray interactor). We therefore add a new property for this purpose.
-Similarly as for the building Unity properties, we have for that to fill the part _Defining a Unity property_: in the _name_ field, write "road". We add a tag as well to facilitate the identification of this type of entity in Unity. For that, in the _tag_ field, write "road". As we want to interact with the roads using the ray interaction, in _Interaction_ check the box _has a collider_ and _is interactable_. For _Aspect_, as we want to represent road geometries and not use a prefab, leave _has a prefab_ unchecked. We want to give them a height of 1m and show them in gray. So we need to fill the _height_ field with "1.0" and the _color_ field with "gray". Click then on the button "Add/Update".
-
-![roadUP](Resources/Images/WizardTutorialRoadUP.png)
-
-#### Definition of the people unity properties 
-In this tutorial, we want to send to send the location of the people agents to Unity without any interaction with them. We therefore add a new property for this purpose.
-In _Defining a Unity property_, write "people" in the _name_ field. As we want no interaction with the people entities, leave all the check box in _Interaction_ unchecked. For _Aspect_, we want to represent people agents using a specific prefab called _Car_, we then have to check _has a prefab_. In _Path to the Prefab_, we have to specify the path to the Prefab. For reasons of Unity limitations, this prefab must absolutely be in the Resources directory of the Unity project. In this tutorial, we want to use the _Car_ prefab located in folder "Assets/Resources/Prefabs/Visual Prefabs/City/Vehicles/", we then write in _Path to the Prefab_ "Prefabs/Visual Prefabs/City/Vehicles/Car". We set the scale of the prefab to "30.0", the rotation coefficient to "-1.0", the rotation offset to "-90.0" and the offset along the Y-Axis to "1.1". Click then on the button "Add/Update".
-
-
-![peopleUP](Resources/Images/WizardTutorialPeopleUP.png)
-
-### Page 4 - Define the species of agents to send to unity  
-This page lets you specify which agent species to send with which propriety. It also allows you to specify for each species whether agents will be sent only once at initialization (static) or at each time step under certain conditions. 
-
-In the case of this tutorial, we want to send roads and buildings only at initiation, and people agents at each time step. We therefore need to check these 3 species. 
-* For buildings, we want to use the "building" property and check the "Static" checkbox. 
-* For roads, we want to use the "road" property, adding a 2m buffer around the roads to represent them as surfaces rather than lines. To do this, we need to fill the _buffer_ field with "2.0". Finally, as with buildings, we only want to send these roads at initialization, so we need to check the "Static" checkbox. 
-* Finally, for people agents, we want to use the "people" properties. As we want to send them at every time step, we can leave the "Static" checkbox unchecked and leave the default value in the _when_ field (send agent list at every time step).
-
-![geometries](Resources/Images/WizardTutorialGeomToSend.png)
-
-### Page 5 - Define the information about the player
-#### Minimum number of players
-_How many players are required to run the simulation._ 
-
-In this tutorial, we'll set this to **1**. 
-
-#### Maximum number of players
-_Does an unlimited number of players can connect to the game?_ 
-
-In this tutorial, we'll **check** this option.
-
-#### Maximum number of players
-_If the model/game has a maximum number of players, what is this maximum number (it must be greater than 0)._ 
-
-In this tutorial, we'll set it to **1** to limit the number of players to one. 
-
-#### Init location of the players
-_Sets the initial location of the players._ 
-
-In this example, we'll set it to **{1000,1000, 100}**.
 
 #### Perception radius of player agent
 _If this option is greater than 0.0, it filters the agents to be sent to Unity, sending only those agents that are at a distance less than or equal to the perception radius._ 
@@ -112,6 +39,93 @@ _If greater than 0.0, this option filters the agents to be sent to Unity, so as 
 
 In this tutorial, we'll leave the **default value (0.0)** as we don't wish to filter the agents sent to Unity. 
 
+<img width="820" alt="Wizard_Experiment" src="https://github.com/user-attachments/assets/5fa67658-8cbd-4399-9561-8b4b6aa0a48b">
+
+
+#### Main display
+_Name of the display, which will be extended to include a VR version._
+
+In this tutorial, only we will extend the only display defined: **carte**.
+
+#### Display to hide
+_Displays that will not be displayed in the experiment._
+
+In this tutorial, we don't want to have the `carte` display, so it **must be checked**.  
+
+![experiment](Resources/Images/WizardTutorialExperiment.png)
+
+### Page 2 - Define the agents and Unity properties for the geometries to send 
+#### General information
+
+An important step is to describe how the entities (agents, geometries) will be sent to Unity, in particular how they will be represented in Unity and how the player will be able to interact with them. In the same way as for "aspects" in GAMA, it will be possible to define sets of properties that can then be assigned to agent species: for each agent species, you will be able to choose a way of sending it to Unity.
+
+Regarding the representation of entities, the tool allows them to be represented in 2 different ways: by their geometry (with optional 3D extrusion) and by a prefab already defined in Unity.
+  
+For interactions, it is possible to define whether the entity will have a physical existence in the world (collider), whether the player will be able to interact with it and how he or she will be able to interact: interaction by ray or possibility of catching the entity. Finally, it is possible to define whether Unity will send GAMA information on the entity's location (for example, if the player moves it).
+
+#### Definition of the road unity properties 
+In this tutorial, we want to send all road geometries to Unity with the possibility to interact with them (to let the player close roads by selecting them through the ray interactor). We therefore add a new property for this purpose and check the road species.
+
+To define a new properties, clicks on the "+" button.
+<img width="820" alt="Wizard-Properties-Add" src="https://github.com/user-attachments/assets/40d1e496-b781-45d1-86d3-fb3489a9c941">
+
+Then choose a name for the new properties. For the road species, we will keep the name "road" for the property. Then, click on "Ok"
+<img width="820" alt="Wizard-Properties-Add-Road" src="https://github.com/user-attachments/assets/d4068eca-4965-4d0b-8ce3-a4e81a2e21dc">
+
+The roads will only be sent at the initialization of the game, thus, we uncheck "Update every" to make it static. For _Aspect_, as we want to represent road geometries and not use a prefab, choose for "Uses" "The geometries of the agents in GAMA". We keep the default color (gray), and the default height/depth (1 #m). We will not use a particular material for these agents, so we let the _material_ field empty. As we want to represent roads as surfaces rather than lines, we add a buffer of 2m buffer around them. To do this, we need to fill the _Buffer_ field with "2.0".
+
+As we want to interact with the roads using the ray interaction, in _Interaction_ check the box _has a collider_ and _is interactable_. 
+
+Finally, we add a tag  to facilitate the identification of this type of entity in Unity. For that, in the _tag_ field, write "road". 
+
+<img width="820" alt="Wizard-Properties-Road" src="https://github.com/user-attachments/assets/685a90f9-ae36-47b8-b313-e5dfcf0046fc">
+
+
+
+#### Definition of the building unity properties 
+In this tutorial, we want to send all building geometries to Unity without interaction. We therefore check the building species add a new property for this purpose. As for road, we have to click on the "+" button to create a new property. Leave the default name ("building"). Similarly to roads, we want to only send the buildings at the initialization, so we uncheck "Update every". 
+For the _Aspect_, we want to represent the building by their GAMA geometries, so we set "Uses" to "The geometry of the agent in GAMA". Concerning the Color, we want to display them in black, so we click on the gray square and choose the black color. 
+
+<img width="820" alt="Wizard-Properties-Building-Color" src="https://github.com/user-attachments/assets/cd592f97-0e24-439e-8a82-6bff86d031fb">
+
+We use the default value for the _Material_ (empty) and Buffer (0.0). For the _Height/depth_ we set the value to _10.0_. We define no interaction for building and no Tag.
+
+
+<img width="820" alt="Wizard-Properties-Building" src="https://github.com/user-attachments/assets/46bdd9a6-2250-4309-a8db-be7384212445">
+
+
+#### Definition of the people unity properties 
+In this tutorial, we want to send the location of the people agents to Unity without any interaction with them. We therefore add a new property for this purpose called "people".
+As we want to sent the people agents at every step, we leave "Update every" checked with the default value for the simulation cycles (_1_).
+
+ For _Aspect_, we want to represent people agents using a specific prefab called _Car_, we then have to select a prefab defined in Unity_ for "Uses". In _Path to the Prefab_, we have to specify the path to the Prefab. For reasons of Unity limitations, this prefab must absolutely be in the Resources directory of the Unity project. In this tutorial, we want to use the _Car_ prefab located in folder "Assets/Resources/Prefabs/Visual Prefabs/City/Vehicles/", we then write in _Path_ "Prefabs/Visual Prefabs/City/Vehicles/Car". We set the scale of the prefab to "30.0", the rotation coefficient to "-1.0", the rotation offset to "-90.0" and the offset along the Y-Axis to "1.1". 
+
+As we want no interaction with the people entities, leave all the check box in _Interaction_ unchecked. We leave also empty the _Tag_ field. 
+
+<img width="820" alt="Wizard-Properties-People" src="https://github.com/user-attachments/assets/b5ae09a4-1898-439b-af0c-e9501e4c4cd0">
+
+
+### Page 3 - Define the information about the player
+#### Min (minimum number of players)
+_How many players are required to run the simulation._ 
+
+In this tutorial, we'll set this to **1**. 
+
+#### Maximum number of players
+_Does an unlimited number of players can connect to the game?_ 
+
+In this tutorial, we'll **check** this option, and set the maximum number of player to 1.
+
+<img width="820" alt="Wizard-Properties-NumPlayer" src="https://github.com/user-attachments/assets/6c0b5389-359c-44bc-929e-3bbbcd388342">
+
+
+By clicking on "Player0" it is possible to set the property of the player. In particular how it is represented in GAMA and in Unity for the other players. As we are here defining a single player GAMA, we will keep the default value for the _Aspect in Unity_. Concerning the attributes, we define the following values:
+
+#### Init location of the player
+_Sets the initial location of Player0._ 
+
+In this example, we'll set it to **{1000,1000, 100}**.
+
 #### Player Size 
 _Player display size in GAMA._ 
 
@@ -120,9 +134,9 @@ In this tutorial, we'll set it to **20.0**.
 #### Player color 
 _Player display color in GAMA._ 
 
-In this tutorial, we'll set it to **#red**. 
+In this tutorial, we keep the red color.
 
-![player](Resources/Images/WizardTutorialPlayer.png)
+<img width="820" alt="Wizard-Properties-PlayerProperties" src="https://github.com/user-attachments/assets/d047d67e-1e1d-435e-9264-3c558d201ebe">
 
 ### Finalizing
 You can then click on finish to generate a new file: "traffic and Pollution-VR.gaml", which will be used to launch the VR version of the model (experiment vr_xp). If the file does not appear, refresh the folder (right click on the folder, then "refresh"). 
