@@ -1,7 +1,8 @@
 ## Grabbing objects
 
 _**Link to the example model**_: [LinkToUnity/Models/Code Examples/User Interaction.gaml](https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/GAMA%20Plugin/gaml.extension.unity/models/LinkToUnity/Models/Code%20Examples/User%20Interaction.gaml)
-![SIMPLE-UserInteraction-2-ezgif com-optimize-2-2](https://github.com/user-attachments/assets/953a304d-2ffe-426a-8044-70b7de18ccf7)
+
+![SIMPLE-UserInteraction-2-ezgif com-optimize-2-3](https://github.com/user-attachments/assets/4e9a9f83-3183-494b-b5bf-b2f8c56aac75)
 
 
 The SIMPLE toolkit offers several forms of interaction with objects defined in unity properties.
