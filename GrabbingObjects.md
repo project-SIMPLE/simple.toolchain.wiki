@@ -11,7 +11,8 @@ More precisely :
 * #grabable: the object has a collider and can be grabbed and moved by the player - an object cannot be both grabbable and selectable by a ray. Note that it is possible for grabbable objects to be tracked from GAMA. To do this, select "send back to GAMA" and the object's position will be sent back to GAMA in real time.
 
 To make an object grabbable, just select the "collider", "interactable" and "grabbable" options in the Unity Properties wizard. You can also select "send back to GAMA" to track object movements in GAMA.
-<img width="797" alt="GrabObject" src="https://github.com/user-attachments/assets/a33d6227-d971-4781-b4de-912fd82fbfbb">
+
+<img width="850" alt="Wizard-grab_property" src="https://github.com/user-attachments/assets/86863289-a533-491d-9d04-fd49244c2697">
 
 This corresponds to this code in GAML: 
 
