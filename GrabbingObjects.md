@@ -2,7 +2,7 @@
 
 _**Link to the example model**_: [LinkToUnity/Models/Code Examples/User Interaction.gaml](https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/GAMA%20Plugin/gaml.extension.unity/models/LinkToUnity/Models/Code%20Examples/User%20Interaction.gaml)
 
-![SIMPLE-UserInteraction-2-ezgif com-optimize-2-3](https://github.com/user-attachments/assets/4e9a9f83-3183-494b-b5bf-b2f8c56aac75)
+![grab-ezgif com-optimize](https://github.com/user-attachments/assets/8b1c9614-6a7f-4cd8-a535-985529425e7a)
 
 
 The SIMPLE toolkit offers several forms of interaction with objects defined in unity properties.
