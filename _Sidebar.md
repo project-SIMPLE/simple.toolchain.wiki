@@ -16,7 +16,7 @@
 9. [Constraining movement of players](09-ConstrainingPlayerMovement)
 10. [Multi-player games](10-MultiPlayerGames)
 11. [Management of agents’ animation](11-ManagingAgentsAnimation)
-12. [Complete game with Menus](04-Recipes/12-CompleteGameWithMenus)
+12. [Complete game with Menus](12-CompleteGameWithMenus)
 
 ## [Tutorials](01-Tutorials)
 1. [From GAMA model to Virtual Universe](02-Tutorial-%E2%80%90-From-GAMA-model-to-Virtual-Universe-%E2%80%90-case-of-a-traffic-model)
