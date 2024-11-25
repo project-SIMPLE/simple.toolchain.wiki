@@ -1,4 +1,4 @@
-## Grabbing objects
+# Grabbing objects
 
 _**Link to the example model**_: [LinkToUnity/Models/Code Examples/User Interaction.gaml](https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/GAMA%20Plugin/gaml.extension.unity/models/LinkToUnity/Models/Code%20Examples/User%20Interaction.gaml)
 

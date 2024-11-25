@@ -6,13 +6,13 @@
 Create a new GAMA project, then copy inside in this project the folders "models" and "includes" from "Toy Models/Traffic" of the model library. In the "model" folder, delete all the models except "Traffic and Pollution.gaml".
 To make the test easier later, set "fullscreen" to false in the "carte" display of the "traffic" experiment.
 
-![Fullscreen to false](Resources/Images/Fullscreen_to_false.png)
+![Fullscreen to false](../Resources/Images/Fullscreen_to_false.png)
 
 
 ## Generation of the VR model
 Open the "Traffic and Pollution.gaml" model in the editor, then, select in the "Unity VR" menu "Model to VR". A Wizard should open. :warning: The "Unity VR" menu only appears if you have the mouse cursor in the text editor of the model.
 
-![MenuVR](Resources/Images/MenuVR.png)
+![MenuVR](../Resources/Images/MenuVR.png)
 
 ### Page 1 - Define the general information to define the VR experiment
 
@@ -52,7 +52,7 @@ _Displays that will not be displayed in the experiment._
 
 In this tutorial, we don't want to have the `carte` display, so it **must be checked**.
 
-![experiment](Resources/Images/WizardTutorialExperiment.png)
+![experiment](../Resources/Images/WizardTutorialExperiment.png)
 
 ### Page 2 - Define the agents and Unity properties for the geometries to send
 #### General information
@@ -141,6 +141,6 @@ In this tutorial, we keep the red color.
 ### Finalizing
 You can then click on finish to generate a new file: "traffic and Pollution-VR.gaml", which will be used to launch the VR version of the model (experiment vr_xp). If the file does not appear, refresh the folder (right click on the folder, then "refresh").
 
-![ModelCreated](Resources/Images/ModelCreated.png)
+![ModelCreated](../Resources/Images/ModelCreated.png)
 
 You can now proceed to [Step 2](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-2)

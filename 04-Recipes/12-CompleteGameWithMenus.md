@@ -1,5 +1,4 @@
-## Complete game with menus
-
+# Complete game with menus
 
 3 Scenes with a menu are provided with the SIMPLE Unity Template:
 * **Startup Menu**: allows to define the starting page of the game, with the possibility to start the game, choose to use or not the middleware and to set the IP (loading of the IP Menu Scene).
@@ -18,7 +17,8 @@ If your are using the « IP Menu » Scene, uncheck « Fixed Properties » in
 
 
 For loading the End of Scene Menu, just use the « end_of_game » action of the Unity Linker:
-```
+
+```java
 reflex end_of_game when: empty(token) {
 	map<string, int> ranking <- rank();
 	string mes <- "";

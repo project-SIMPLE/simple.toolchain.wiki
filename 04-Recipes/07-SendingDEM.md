@@ -1,4 +1,4 @@
-## Sending a Digital Elevation Model (DEM) from GAMA
+# Sending a Digital Elevation Model (DEM) from GAMA
 
 _**Link to the example model**_: [LinkToUnity/Models/Code Examples/Send DEM.gaml](https://github.com/project-SIMPLE/simple.toolchain/blob/2024-06/GAMA%20Plugin/gaml.extension.unity/models/LinkToUnity/Models/Code%20Examples/Send%20DEM.gaml)
 

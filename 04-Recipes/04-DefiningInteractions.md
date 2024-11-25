@@ -1,4 +1,4 @@
-## Defining new interactions
+# Defining new interactions
 
 ### Step 1 - defining a new input action
 Double click on "XRI Default Input Actions" in "Assets/Samples/XR Interaction Toolkit/2.4.3/Starter Assets"
