@@ -6,12 +6,12 @@
 * **IP Menu**: allows to set the IP of the Computer running GAMA (or the middleware) through a virtual keyboard.
 * **End of Game Menu**: allows to restart the game and to display a last message to the player (i.e. final score, ranking, etc.)
 
-<img width="561" alt="Menus" src="https://github.com/user-attachments/assets/24f704d9-195d-4fa7-ab7f-03195828a4c4">
+<img width="561" alt="Menus" src="https://github.com/user-attachments/assets/24f704d9-195d-4fa7-ab7f-03195828a4c4" />
 
 
 To use them: add them (and check them) in the Build Settings. The « Startup Menu » scene should be first Scene (0 - you can drag and drop the Scene to change the order).
 
-<img width="832" alt="Build_withMenu" src="https://github.com/user-attachments/assets/eec4368b-f9cf-496f-8a24-89c612f30f6a">
+<img width="832" alt="Build_withMenu" src="https://github.com/user-attachments/assets/eec4368b-f9cf-496f-8a24-89c612f30f6a" />
 
 
 If your are using the « IP Menu » Scene, uncheck « Fixed Properties » in the Connection Manager.

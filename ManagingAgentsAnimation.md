@@ -6,12 +6,12 @@ _**Link to the example model**_: [LinkToUnity/Models/Code Examples/Manage Animat
 
 The general principle is to modify from GAMA the parameters of an animator or sent triggers to it. It works both for geometries/agents (sent to Unity using add_geometries_to_send) and other player agents (player_unity_properties).
 
-<img width="756" alt="Animation" src="https://github.com/user-attachments/assets/67b8de21-31ac-4275-af36-90fb6e65f828">
+<img width="756" alt="Animation" src="https://github.com/user-attachments/assets/67b8de21-31ac-4275-af36-90fb6e65f828" />
 
 
 The triggering of an animation is done using the action "update_animation" of the Unity Linker.
 
-```
+```java
 ask unity_linker {
 	do update_animation(
 		players: unity_player as list, //list of players to send the information to

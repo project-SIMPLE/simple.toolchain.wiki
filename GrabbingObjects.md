@@ -15,11 +15,10 @@ More precisely :
 
 To make an object grabbable, just select the "collider", "interactable" and "grabbable" options in the Unity Properties wizard. You can also select "send back to GAMA" to track object movements in GAMA.
 
-<img width="850" alt="Wizard-grab_property" src="https://github.com/user-attachments/assets/86863289-a533-491d-9d04-fd49244c2697">
+<img width="850" alt="Wizard-grab_property" src="https://github.com/user-attachments/assets/86863289-a533-491d-9d04-fd49244c2697" />
 
-This corresponds to this code in GAML: 
+This corresponds to this code in GAML:
 
 ```gaml
 geometry_properties("grabable_object", nil, object_aspect, #grabable, true);
 ```
-
