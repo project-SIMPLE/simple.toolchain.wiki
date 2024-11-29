@@ -22,7 +22,7 @@ species road {
 
 ```
 
-![TutorialGAMARoad](../Resources/Images/TutorialGAMARoad.png)
+![TutorialGAMARoad](https://github.com/user-attachments/assets/2b5a2e04-80cc-4e81-83d0-195a65573437)
 
 We will then modify the reflex update_road_speed of the global section to take into account the fact that speed on a blocked road will be close to 0.
 
@@ -34,11 +34,12 @@ reflex update_road_speed {
 }
 
 ```
-![TutorialGAMAGlobal](../Resources/Images/TutorialGAMAGlobal.png)
+
+![TutorialGAMAGlobal](https://github.com/user-attachments/assets/bd7460c4-3f1d-480e-8773-c9ebd3e5eec8)
 
 Finally, we will modify the "carte" display to be able to see the change for the display of roads. For that, just change the line "species road refresh: false;" by "species road refresh: true;".
 
-![TutorialGAMADisplay](../Resources/Images/TutorialGAMADisplay.png)
+![TutorialGAMADisplay](https://github.com/user-attachments/assets/e3b2beac-213e-496b-aa69-818267e4c954)
 
 #### Traffic and Pollution-VR.gaml
 We're going to add an action to block a specific road (based on its name) in the Unity Linker species. In order to make a direct link between roads and their names, we've defined a map called "roads" that allows you to obtain the right road directly from a road name. This action will be called directly from Unity. If the route is not null, if the route is already blocked, the action will unblock it, and block it otherwise.
@@ -62,13 +63,13 @@ We're going to add an action to block a specific road (based on its name) in the
 	}
 ```
 
-![TutorialGAMAUnityLinker](../Resources/Images/TutorialGAMAUnityLinker.png)
+![TutorialGAMAUnityLinker](https://github.com/user-attachments/assets/67e61064-cbaa-4ed2-8864-77e7b511e67e)
 
 ### Modification of the Unity project
 The first step is to extend the ray interaction distance.
 Inspect "GodViewPlayer/XR Origin (XR Rig)/Camera Offset/Right Controller/Ray Interactor", then set the "Max Raycast Distance" (in "XR Ray Interactor/Raycast Configuration") to 500 and in "XR Interactor Line Visual" uncheck "Override Line Length".
 
-![TutorialRayInteractor](../Resources/Images/TutorialRayInteractor.png)
+![TutorialRayInteractor](https://github.com/user-attachments/assets/e1984e77-5f51-492b-8a97-10100064b950)
 
 The second step is to specify what will happen when the player points the ray at a route and selects it.
 Open the script Assets/Gama Provider/SimulationManagerInteraction. In this script, 3 functions control the XR-interaction: HoverEnterInteraction, HoverExitInteraction and SelectInteraction.
@@ -126,19 +127,24 @@ SelectInteraction specifies what happens when the player selects an object (by d
         }
     }
 ```
-![TutorialSelectInteraction](../Resources/Images/TutorialSelectInteraction.png)
+
+![TutorialSelectInteraction](https://github.com/user-attachments/assets/d8e6ff08-cab2-48de-9cb8-3a2203f0b435)
 
 ### Other types of interactions
 It's possible to go further in specifying interactions. In particular, it is possible to define exactly what will happen when the player uses a specific button/stick on the controller. To do this, a first step consists in defining a specific action by editing the "XRI Default Input Actions" file in "Assets/Samples/XR Interaction Tookit/2.4.3/Starter Assets". Double-click on this file to open it. Specific actions can be added afterwards. For example, in "XRI RightHand Interaction", we've added a "Main Button" action of type "Button".  In the Path, we specified that this action will be triggered by the main button on the right-hand controller.
 
 To be able to use this action, we added a SerializedField in the SimulationManager Script:
+
 ```cs
 [SerializeField] private InputActionReference primaryRightHandButton;
 ```
+
 And in the Game Manager, we drag and drop the MainButton action to this field. Then, in the update function (that is activated at each frame),in order to trigger the TriggerMainButton when the main button is pushed we added:
+
 ```cs
  if (primaryRightHandButton != null && primaryRightHandButton.action.triggered) {
        TriggerMainButton();
  }
 ```
+
 Note that what happens when the main button is triggered can be defined using the "TriggerMainButton" method in the SimulationManagerInteraction class.
