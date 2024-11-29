@@ -136,4 +136,4 @@ You can then click on finish to generate a new file: "traffic and Pollution-VR.g
 
 ![ModelCreated](https://github.com/user-attachments/assets/8117e89d-03ac-4295-a182-4c6cfecbcdea)
 
-You can now proceed to [Step 2](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-2)
+You can now proceed to [Step 2](https://github.com/project-SIMPLE/simple.toolchain/wiki/04-Tutorial-%E2%80%90-Step-2)
