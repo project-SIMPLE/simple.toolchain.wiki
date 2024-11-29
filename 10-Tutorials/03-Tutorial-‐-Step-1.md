@@ -6,13 +6,12 @@
 Create a new GAMA project, then copy inside in this project the folders "models" and "includes" from "Toy Models/Traffic" of the model library. In the "model" folder, delete all the models except "Traffic and Pollution.gaml".
 To make the test easier later, set "fullscreen" to false in the "carte" display of the "traffic" experiment.
 
-![Fullscreen to false](../Resources/Images/Fullscreen_to_false.png)
-
+![Fullscreen to false](https://github.com/user-attachments/assets/e9bdaa91-89a0-4114-b27b-c51a19e89a92)
 
 ## Generation of the VR model
 Open the "Traffic and Pollution.gaml" model in the editor, then, select in the "Unity VR" menu "Model to VR". A Wizard should open. :warning: The "Unity VR" menu only appears if you have the mouse cursor in the text editor of the model.
 
-![MenuVR](../Resources/Images/MenuVR.png)
+![MenuVR](https://github.com/user-attachments/assets/f6d2732a-b439-4a69-aecf-b3272f70bc6a)
 
 ### Page 1 - Define the general information to define the VR experiment
 
@@ -21,13 +20,10 @@ _Name of the experiment, which will be extended to include a VR version._
 
 In this tutorial, we will extend the only experiment defined: **traffic**.
 
-
 #### Minimum duration of a cycle (in s)
 _This represents the minimum time between two simulation steps. As GAMA will be sending information to Unity at each simulation step, setting a minimum value for this variable ensures that the Unity client doesn't receive too much information too quickly._
 
--
-In this tutorial, we will set the value to **0.1**.
-
+- In this tutorial, we will set the value to **0.1**.
 
 #### Perception radius of player agent
 _If this option is greater than 0.0, it filters the agents to be sent to Unity, sending only those agents that are at a distance less than or equal to the perception radius._
@@ -41,7 +37,6 @@ In this tutorial, we'll leave the **default value (0.0)** as we don't wish to fi
 
 <img width="820" alt="Wizard_Experiment" src="https://github.com/user-attachments/assets/5fa67658-8cbd-4399-9561-8b4b6aa0a48b" />
 
-
 #### Main display
 _Name of the display, which will be extended to include a VR version._
 
@@ -52,7 +47,7 @@ _Displays that will not be displayed in the experiment._
 
 In this tutorial, we don't want to have the `carte` display, so it **must be checked**.
 
-![experiment](../Resources/Images/WizardTutorialExperiment.png)
+![experiment](https://github.com/user-attachments/assets/91ba676d-017f-4709-8294-5e57e9d3888f)
 
 ### Page 2 - Define the agents and Unity properties for the geometries to send
 #### General information
@@ -79,8 +74,6 @@ As we want to interact with the roads using the ray interaction, in _Interaction
 Finally, we add a tag  to facilitate the identification of this type of entity in Unity. For that, in the _tag_ field, write "road".
 
 <img width="820" alt="Wizard-Properties-Road" src="https://github.com/user-attachments/assets/685a90f9-ae36-47b8-b313-e5dfcf0046fc" />
-
-
 
 #### Definition of the building unity properties
 In this tutorial, we want to send all building geometries to Unity without interaction. We therefore check the building species add a new property for this purpose. As for road, we have to click on the "+" button to create a new property. Leave the default name ("building"). Similarly to roads, we want to only send the buildings at the initialization, so we uncheck "Update every".
@@ -141,6 +134,6 @@ In this tutorial, we keep the red color.
 ### Finalizing
 You can then click on finish to generate a new file: "traffic and Pollution-VR.gaml", which will be used to launch the VR version of the model (experiment vr_xp). If the file does not appear, refresh the folder (right click on the folder, then "refresh").
 
-![ModelCreated](../Resources/Images/ModelCreated.png)
+![ModelCreated](https://github.com/user-attachments/assets/8117e89d-03ac-4295-a182-4c6cfecbcdea)
 
 You can now proceed to [Step 2](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-2)
