@@ -35,7 +35,6 @@ _If greater than 0.0, this option filters the agents to be sent to Unity, so as 
 
 In this tutorial, we'll leave the **default value (0.0)** as we don't wish to filter the agents sent to Unity.
 
-<img width="820" alt="Wizard_Experiment" src="https://github.com/user-attachments/assets/5fa67658-8cbd-4399-9561-8b4b6aa0a48b" />
 
 #### Main display
 _Name of the display, which will be extended to include a VR version._
@@ -47,7 +46,8 @@ _Displays that will not be displayed in the experiment._
 
 In this tutorial, we don't want to have the `carte` display, so it **must be checked**.
 
-![experiment](https://github.com/user-attachments/assets/91ba676d-017f-4709-8294-5e57e9d3888f)
+<img width="820" alt="Wizard_Experiment" src="https://github.com/user-attachments/assets/5fa67658-8cbd-4399-9561-8b4b6aa0a48b" />
+
 
 ### Page 2 - Define the agents and Unity properties for the geometries to send
 #### General information
