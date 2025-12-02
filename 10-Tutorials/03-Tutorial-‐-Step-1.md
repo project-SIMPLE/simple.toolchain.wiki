@@ -4,7 +4,7 @@
 
 
 Create a new GAMA project, then copy inside in this project the folders "models" and "includes" from "Toy Models/Traffic" of the model library. In the "model" folder, delete all the models except "Traffic and Pollution.gaml".
-To make the test easier later, set "fullscreen" to false in the "carte" display of the "traffic" experiment.
+To make testing easier later, set ‘fullscreen’ to false in the ‘carte’ display of the ‘traffic’ experiment (if it is not already set to false)
 
 ![Fullscreen to false](https://github.com/user-attachments/assets/e9bdaa91-89a0-4114-b27b-c51a19e89a92)
 
