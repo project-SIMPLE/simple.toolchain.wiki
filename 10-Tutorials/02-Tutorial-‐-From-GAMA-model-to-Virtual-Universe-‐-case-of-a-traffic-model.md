@@ -12,6 +12,6 @@ This tutorial shows how to build a complete virtual environment with interaction
 * Unity 6 and the [Unity Simple template project](https://github.com/project-SIMPLE/simple.toolchain/tree/Unity-6/Unity%20Template). Information about the installation and use of the template project can be found [here](https://github.com/project-SIMPLE/simple.toolchain/tree/Unity-6/Unity%20Template#installation).
 
 ## Steps
-1. [Generation of the basic GAMA model](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-1)
-2. [Creation of the Unity basic game](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-2)
-3. [Adding interactions](https://github.com/project-SIMPLE/simple.toolchain/wiki/Tutorial-%E2%80%90-Step-3)
+1. [Generation of the basic GAMA model](https://github.com/project-SIMPLE/simple.toolchain/wiki/03-Tutorial-%E2%80%90-Step-1)
+2. [Creation of the Unity basic game](https://github.com/project-SIMPLE/simple.toolchain/wiki/03-Tutorial-%E2%80%90-Step-2)
+3. [Adding interactions](https://github.com/project-SIMPLE/simple.toolchain/wiki/03-Tutorial-%E2%80%90-Step-3)
