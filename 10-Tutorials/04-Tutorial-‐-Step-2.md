@@ -32,3 +32,6 @@ In this tutorial, we'll be using the a game object to represent the player, whic
 The model can be launched in different ways: from a headset/directly from unity in play mode - with/without middleware. The middleware makes it possible to better manage the connections between GAMA and Unity and is mandatory in the context of a multi-player game. It is thus recommended to use it.
 
 all the information about running model can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/Running-a-model-game).
+
+
+You can now proceed to [Step 3](https://github.com/project-SIMPLE/simple.toolchain/wiki/04-Tutorial-%E2%80%90-Step-3)
