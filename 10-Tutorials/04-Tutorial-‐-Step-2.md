@@ -34,4 +34,4 @@ The model can be launched in different ways: from a headset/directly from unity 
 all the information about running model can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/Running-a-model-game).
 
 
-You can now proceed to [Step 3](https://github.com/project-SIMPLE/simple.toolchain/wiki/04-Tutorial-%E2%80%90-Step-3)
+You can now proceed to [Step 3](https://github.com/project-SIMPLE/simple.toolchain/wiki/05-Tutorial-%E2%80%90-Step-3)
