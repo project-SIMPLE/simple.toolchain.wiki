@@ -29,7 +29,7 @@ In this tutorial, we'll be using the a game object to represent the player, whic
 ## Test of the model
 The model can be launched in different ways: either from a headset or directly from Unity in Play mode. If the model is launched in Unity’s Play mode, a simulator can be used to move the player and interact with objects.
 
-all the information about running model can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/Running-a-model-game).
+all the information about running model can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/01-Running-a-model-game).
 
 
 You can now proceed to [Step 3](https://github.com/project-SIMPLE/simple.toolchain/wiki/05-Tutorial-%E2%80%90-Step-3)
