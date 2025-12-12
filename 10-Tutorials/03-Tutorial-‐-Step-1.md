@@ -67,13 +67,13 @@ To define a new properties, clicks on the "+" button.
 Then choose a name for the new properties. For the road species, we will keep the name "road" for the property. Then, click on "Ok"
 <img width="820" alt="Wizard-Properties-Add-Road" src="https://github.com/user-attachments/assets/d4068eca-4965-4d0b-8ce3-a4e81a2e21dc" />
 
-The roads will only be sent at the initialization of the game, thus, we uncheck "Update every" to make it static. For _Aspect_, as we want to represent road geometries and not use a prefab, choose for "Uses" "The geometries of the agents in GAMA". We keep the default color (gray), and the default height/depth (1 #m). We will not use a particular material for these agents, so we let the _material_ field empty. As we want to represent roads as surfaces rather than lines, we add a buffer of 2m buffer around them. To do this, we need to fill the _Buffer_ field with "2.0".
+The roads will only be sent at the initialization of the game, thus, we uncheck "Update every" to make it static. For _Aspect_, as we want to represent road geometries and not use a prefab, choose for "Uses" "The geometries of the agents in GAMA". We keep the default color (gray), and the default height/depth (1 #m). We will not use a particular material for these agents, so we let the _material_ field empty. As we want to represent roads as surfaces rather than lines, we add a buffer of 2m buffer around them. To do this, we need to fill the _Buffer_ field with "3.0".
 
 As we want to interact with the roads using the ray interaction, in _Interaction_ check the box _has a collider_ and _is interactable_.
 
 Finally, we add a tag  to facilitate the identification of this type of entity in Unity. For that, in the _tag_ field, write "road".
+<img width="820" height="650" alt="Wizard-Properties-Road" src="https://github.com/user-attachments/assets/d6d3560e-321d-46f1-893a-ff13b6bef8fc" />
 
-<img width="820" alt="Wizard-Properties-Road" src="https://github.com/user-attachments/assets/685a90f9-ae36-47b8-b313-e5dfcf0046fc" />
 
 #### Definition of the building unity properties
 In this tutorial, we want to send all building geometries to Unity without interaction. We therefore check the building species add a new property for this purpose. As for road, we have to click on the "+" button to create a new property. Leave the default name ("building"). Similarly to roads, we want to only send the buildings at the initialization, so we uncheck "Update every".
@@ -81,21 +81,18 @@ For the _Aspect_, we want to represent the building by their GAMA geometries, so
 
 <img width="820" alt="Wizard-Properties-Building-Color" src="https://github.com/user-attachments/assets/cd592f97-0e24-439e-8a82-6bff86d031fb" />
 
-We use the default value for the _Material_ (empty) and Buffer (0.0). For the _Height/depth_ we set the value to _10.0_. We define no interaction for building and no Tag.
-
-
-<img width="820" alt="Wizard-Properties-Building" src="https://github.com/user-attachments/assets/46bdd9a6-2250-4309-a8db-be7384212445" />
+We use the default value for the _Material_ (empty) and Buffer (0.0). For the _Height/depth_ we set the value to _5.0_. We define no interaction for building and no Tag.
+<img width="820" height="650" alt="Wizard-Properties-Building" src="https://github.com/user-attachments/assets/c4cb4c11-c957-40ea-aade-4e25445d59c6" />
 
 
 #### Definition of the people unity properties
 In this tutorial, we want to send the location of the people agents to Unity without any interaction with them. We therefore add a new property for this purpose called "people".
 As we want to sent the people agents at every step, we leave "Update every" checked with the default value for the simulation cycles (_1_).
 
- For _Aspect_, we want to represent people agents using a specific prefab called _Car_, we then have to select a prefab defined in Unity_ for "Uses". In _Path to the Prefab_, we have to specify the path to the Prefab. For reasons of Unity limitations, this prefab must absolutely be in the Resources directory of the Unity project. In this tutorial, we want to use the _Car_ prefab located in folder "Assets/Resources/Prefabs/Visual Prefabs/City/Vehicles/", we then write in _Path_ "Prefabs/Visual Prefabs/City/Vehicles/Car". We set the scale of the prefab to "30.0", the rotation coefficient to "1.0", the rotation offset to "-90.0" and the offset along the Y-Axis to "0.2".
+ For _Aspect_, we want to represent people agents using a specific prefab called _Car_, we then have to select a prefab defined in Unity_ for "Uses". In _Path to the Prefab_, we have to specify the path to the Prefab. For reasons of Unity limitations, this prefab must absolutely be in the Resources directory of the Unity project. In this tutorial, we want to use the _Car_ prefab located in folder "Assets/Resources/Prefabs/Visual Prefabs/City/Vehicles/", we then write in _Path_ "Prefabs/Visual Prefabs/City/Vehicles/Car". We set the scale of the prefab to "60.0", the rotation coefficient to "1.0", the rotation offset to "-90.0" and the offset along the Y-Axis to "1.5".
 
 As we want no interaction with the people entities, leave all the check box in _Interaction_ unchecked. We leave also empty the _Tag_ field.
-
-<img width="820" alt="Wizard-Properties-People" src="https://github.com/user-attachments/assets/b5ae09a4-1898-439b-af0c-e9501e4c4cd0" />
+<img width="820" height="651" alt="Wizard-Properties-People" src="https://github.com/user-attachments/assets/41a605ed-270b-49d4-b631-9c12dbf4df0d" />
 
 
 ### Page 3 - Define the information about the player
@@ -109,7 +106,8 @@ _Does an unlimited number of players can connect to the game?_
 
 In this tutorial, we'll **check** this option, and set the maximum number of player to 1.
 
-<img width="820" alt="Wizard-Properties-NumPlayer" src="https://github.com/user-attachments/assets/6c0b5389-359c-44bc-929e-3bbbcd388342" />
+
+<img width="818" height="650" alt="Wizard-Properties-NumPlayer" src="https://github.com/user-attachments/assets/41db03f2-ac44-4c6c-adf6-ae741dcc17aa" />
 
 
 By clicking on "Player0" it is possible to set the property of the player. In particular how it is represented in GAMA and in Unity for the other players. As we are here defining a single player GAMA, we will keep the default value for the _Aspect in Unity_. Concerning the attributes, we define the following values:
@@ -117,19 +115,18 @@ By clicking on "Player0" it is possible to set the property of the player. In pa
 #### Init location of the player
 _Sets the initial location of Player0._
 
-In this example, we'll set it to **{1000,1000, 100}**.
+In this example, we'll set it to **{1100,1400, 300}**.
 
 #### Player Size
 _Player display size in GAMA._
 
-In this tutorial, we'll set it to **20.0**.
+In this tutorial, we'll set it to **100.0**.
 
 #### Player color
 _Player display color in GAMA._
 
 In this tutorial, we keep the red color.
-
-<img width="820" alt="Wizard-Properties-PlayerProperties" src="https://github.com/user-attachments/assets/d047d67e-1e1d-435e-9264-3c558d201ebe" />
+<img width="820" alt="Wizard-Properties-PlayerProperties" src="https://github.com/user-attachments/assets/6c0b5389-359c-44bc-929e-3bbbcd388342" />
 
 ### Finalizing
 You can then click on finish to generate a new file: "traffic and Pollution-VR.gaml", which will be used to launch the VR version of the model (experiment vr_xp). If the file does not appear, refresh the folder (right click on the folder, then "refresh").
