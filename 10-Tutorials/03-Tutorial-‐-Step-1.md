@@ -106,8 +106,8 @@ _Does an unlimited number of players can connect to the game?_
 
 In this tutorial, we'll **check** this option, and set the maximum number of player to 1.
 
+<img width="820" alt="Wizard-Properties-NumPlayer" src="https://github.com/user-attachments/assets/6c0b5389-359c-44bc-929e-3bbbcd388342" />
 
-<img width="818" height="650" alt="Wizard-Properties-NumPlayer" src="https://github.com/user-attachments/assets/41db03f2-ac44-4c6c-adf6-ae741dcc17aa" />
 
 
 By clicking on "Player0" it is possible to set the property of the player. In particular how it is represented in GAMA and in Unity for the other players. As we are here defining a single player GAMA, we will keep the default value for the _Aspect in Unity_. Concerning the attributes, we define the following values:
@@ -126,7 +126,8 @@ In this tutorial, we'll set it to **100.0**.
 _Player display color in GAMA._
 
 In this tutorial, we keep the red color.
-<img width="820" alt="Wizard-Properties-PlayerProperties" src="https://github.com/user-attachments/assets/6c0b5389-359c-44bc-929e-3bbbcd388342" />
+
+<img width="818" height="650" alt="Wizard-Properties-NumPlayer" src="https://github.com/user-attachments/assets/41db03f2-ac44-4c6c-adf6-ae741dcc17aa" />
 
 ### Finalizing
 You can then click on finish to generate a new file: "traffic and Pollution-VR.gaml", which will be used to launch the VR version of the model (experiment vr_xp). If the file does not appear, refresh the folder (right click on the folder, then "refresh").
