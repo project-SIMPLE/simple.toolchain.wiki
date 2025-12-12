@@ -3,47 +3,22 @@
 In what follows, we assume that the user has a GAMA model adapted to VR and a Unity project with at least one scene containing the prefabs needed to connect to GAMA. See the [tutorial](https://github.com/project-SIMPLE/simple.toolchain/wiki/02-Tutorial-%E2%80%90-From-GAMA-model-to-Virtual-Universe-%E2%80%90-case-of-a-traffic-model) for more information on designing this GAMA model and the Unity project.
 
 # General information
-The model can be launched in different ways: from a headset/directly from unity in play mode - with/without middleware. The middleware makes it possible to better manage the connections between GAMA and Unity and is mandatory in the context of a multi-player game. It is thus recommended to use it.
+The model can be launched in two different ways: from a headset or directly from Unity in Play mode.
+In the following sections, we describe both options. In all cases, the middleware connected to GAMA must be running before starting the Unity application.
 
-We will see in the following two ways to launch the game with the middleware: from Unity in play mode; from a VR headset. In all cases it will be necessary to run the middleware, connect GAMA to it, and launch the simulation from GAMA before, i.e. start the Unity experiment of the GAMA model.
+The middleware can be downloaded [here](https://github.com/project-SIMPLE/simple.webplatform/archive/refs/heads/main.zip). All the information about the running of the middleware can be found in the [middleware wiki](https://github.com/project-SIMPLE/GamaServerMiddleware).
 
-The middleware can be downloaded [here](https://github.com/project-SIMPLE/GamaServerMiddleware/archive/refs/heads/main.zip). All the information about the running of the middleware can be found in the [middleware wiki](https://github.com/project-SIMPLE/GamaServerMiddleware).
+Note that when the SIMPLE tool generates a VR Gaml file, it also produces two additional files: settings.json, which contains information about the model to run and its execution conditions, and a .env file, which allows the modeler’s workspace to be added to the middleware. For this second file (which is hidden in the project folder), the user must copy it into the middleware folder.
 
 # Running the model/game
 
 ## From Unity
 To run the model/game from Unity, follow the following steps:
-1. Run the middleware
-  - If you're using **Windows**: run ``start.bat``, located in the project root directory.
-  - If you're using **MacOS** or **Linux**: run ``start.sh``, located in the project root directory.
+1. Run GAMA 
+2. Run the middleware
+3. Open the page: [[text](http://localhost:8000/)](http://localhost:8000/)
 
-![Terminal - running the middleware](https://github.com/user-attachments/assets/8f94d520-2da5-4a54-87b7-6cd1133de640)
 
-The middleware will open a new page ([http://localhost:8000](http://localhost:8000)) on your default web browser. if this page does not appear, just reload the page.
-
-You should then get this page:
-
-![Middleware - start](https://github.com/user-attachments/assets/0d919cb9-dedc-4828-bd77-8629c54078ed)
-
-**2. Run GAMA**
-
-This step can be done before step 1. In this case, the middleware is connected directly to GAMA and you can proceed to step 4.
-
-**3. Connect GAMA to the middleware**
-
-On the middleware web page, click on "Try Connection". GAMA should after be connected (appearing in green).
-
-![Middleware - GAMA connected](https://github.com/user-attachments/assets/31519d4b-ed78-4e15-9ce0-83da0c9dd54f)
-
-**4. Launch the experiment**
-
-In GAMA, runs the experiment integrating the connection with Unity. As an example, we will run the experiment "vr_xp" of the model provided with GAMA's Unity plugin: "Plugin models/LinkToUnity/Models/Code Examples/Send Static data.gaml"
-
-![GAMA - run xp](https://github.com/user-attachments/assets/b886657e-724a-4399-8b71-9acbd2256884)
-
-On the middleware web page, you should be able to see the status of the experiment in orange ("simulation paused")
-
-![Middleware - xp ok](https://github.com/user-attachments/assets/cf404e47-848d-4496-b8b3-0a513092b223)
 
 **5. Push on the Unity Play button**
 
