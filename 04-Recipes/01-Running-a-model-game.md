@@ -17,7 +17,7 @@ To run the model/game from Unity, follow the following steps:
 1. Run GAMA 
 2. Run the middleware
 3. Open the page: [[text](http://localhost:8000/)](http://localhost:8000/)
-
+4. Choose the game in the middleware interface
 
 
 **5. Push on the Unity Play button**
@@ -25,18 +25,6 @@ To run the model/game from Unity, follow the following steps:
 Open the Scene that you want to run (it has to contain a Connection Manager and a Game manager). For example, in linked to the model "Send Static data.gaml" we will open in the "UnityVRTemplate" the Scene "Scenes/Code Examples/Receive Static Data". Then, clicks on the Play button.
 
 ![Unity - Play](https://github.com/user-attachments/assets/836a87b0-eef2-4d48-be25-397c0872c5a4)
-
-**6. Add the player**
-
-On the middleware web page, you should see the player trying to connect to the middleware in orange. Click the Add button to add it.
-
-![Middleware - player](https://github.com/user-attachments/assets/ab1b4f20-e281-4c8c-855a-09875312d579)
-
-The middleware should turn green and you will see the geometry sent by GAMA in Unity.
-
-![Middleware - ok](https://github.com/user-attachments/assets/7f03cd6d-43a9-44f6-9176-570176227ded)
-
-![Result - Unity](https://github.com/user-attachments/assets/1937fa8a-6b0c-48d3-9b19-fd034a5ff35f)
 
 ## From a headset
 Connecting a headset to GAMA is the same as running Unity with GAMA. The only difference is the need to set the correct IP and build and export the application on the headset.
