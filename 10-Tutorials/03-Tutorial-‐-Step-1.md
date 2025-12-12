@@ -72,7 +72,7 @@ The roads will only be sent at the initialization of the game, thus, we uncheck 
 As we want to interact with the roads using the ray interaction, in _Interaction_ check the box _has a collider_ and _is interactable_.
 
 Finally, we add a tag  to facilitate the identification of this type of entity in Unity. For that, in the _tag_ field, write "road".
-<img width="820" height="650" alt="Wizard-Properties-Road" src="https://github.com/user-attachments/assets/d6d3560e-321d-46f1-893a-ff13b6bef8fc" />
+<img width="820" alt="Wizard-Properties-Road" src="https://github.com/user-attachments/assets/d6d3560e-321d-46f1-893a-ff13b6bef8fc" />
 
 
 #### Definition of the building unity properties
@@ -82,7 +82,7 @@ For the _Aspect_, we want to represent the building by their GAMA geometries, so
 <img width="820" alt="Wizard-Properties-Building-Color" src="https://github.com/user-attachments/assets/cd592f97-0e24-439e-8a82-6bff86d031fb" />
 
 We use the default value for the _Material_ (empty) and Buffer (0.0). For the _Height/depth_ we set the value to _5.0_. We define no interaction for building and no Tag.
-<img width="820" height="650" alt="Wizard-Properties-Building" src="https://github.com/user-attachments/assets/c4cb4c11-c957-40ea-aade-4e25445d59c6" />
+<img width="820" alt="Wizard-Properties-Building" src="https://github.com/user-attachments/assets/c4cb4c11-c957-40ea-aade-4e25445d59c6" />
 
 
 #### Definition of the people unity properties
@@ -92,7 +92,7 @@ As we want to sent the people agents at every step, we leave "Update every" chec
  For _Aspect_, we want to represent people agents using a specific prefab called _Car_, we then have to select a prefab defined in Unity_ for "Uses". In _Path to the Prefab_, we have to specify the path to the Prefab. For reasons of Unity limitations, this prefab must absolutely be in the Resources directory of the Unity project. In this tutorial, we want to use the _Car_ prefab located in folder "Assets/Resources/Prefabs/Visual Prefabs/City/Vehicles/", we then write in _Path_ "Prefabs/Visual Prefabs/City/Vehicles/Car". We set the scale of the prefab to "60.0", the rotation coefficient to "1.0", the rotation offset to "-90.0" and the offset along the Y-Axis to "1.5".
 
 As we want no interaction with the people entities, leave all the check box in _Interaction_ unchecked. We leave also empty the _Tag_ field.
-<img width="820" height="651" alt="Wizard-Properties-People" src="https://github.com/user-attachments/assets/41a605ed-270b-49d4-b631-9c12dbf4df0d" />
+<img width="820" alt="Wizard-Properties-People" src="https://github.com/user-attachments/assets/41a605ed-270b-49d4-b631-9c12dbf4df0d" />
 
 
 ### Page 3 - Define the information about the player
@@ -127,7 +127,7 @@ _Player display color in GAMA._
 
 In this tutorial, we keep the red color.
 
-<img width="818" height="650" alt="Wizard-Properties-NumPlayer" src="https://github.com/user-attachments/assets/41db03f2-ac44-4c6c-adf6-ae741dcc17aa" />
+<img width="818" alt="Wizard-Properties-NumPlayer" src="https://github.com/user-attachments/assets/41db03f2-ac44-4c6c-adf6-ae741dcc17aa" />
 
 ### Finalizing
 You can then click on finish to generate a new file: "traffic and Pollution-VR.gaml", which will be used to launch the VR version of the model (experiment vr_xp). If the file does not appear, refresh the folder (right click on the folder, then "refresh").
