@@ -24,7 +24,6 @@ In this tutorial, we will just add a new tag called "road" for the road agents.
 ## SkyViewPlayer
 In this tutorial, we'll be using the a game object to represent the player, which allows the player to move horizontally with the right joystick and vertically with the left. We will use the default value for this game object except for the movement speed. We will change  the movement speed to make it faster. To do this, inspect the "Locomotion" game object inside the "SkyViewPlayer" game object and set the "Move Vertical" script speed to 20 and the "Move Horizontal" script speed to 20 and the rotation speed to 10.
 
-!
 <img width="1250"  alt="Locomotion" src="https://github.com/user-attachments/assets/894aa50e-5071-48a0-a429-f5b12a972449" />
 
 ## Test of the model
