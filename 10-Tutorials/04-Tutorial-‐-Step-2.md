@@ -15,21 +15,20 @@ Then select the "Main Scene - Sky View Player" template.
 ## Game manager settings
 An important point to note concerns the tags used in the model, particularly those sent with the geometries: these must have already been defined in the Unity project. To define a new tag, just inspect any game object in the scene, then in "Tag", select "Add Tag". Then click on the "+" at the end of the tag list and define the new tag.
 
-![TutorialAddTag1](https://github.com/user-attachments/assets/e9b18891-73b6-47c0-a803-997cae0e13f5)
-
-![TutorialAddTag2](https://github.com/user-attachments/assets/a1303b0c-109b-457c-a453-d5111879c00b)
+<img width="1022"  alt="add Tag" src="https://github.com/user-attachments/assets/38542af2-47f6-4ba1-827b-630e7d232c2d" />
 
 In this tutorial, we will just add a new tag called "road" for the road agents.
 
-![TutorialAddTagRoad](https://github.com/user-attachments/assets/4234ad2f-b04e-41da-8283-dbc0363b769d)
+<img width="1725" alt="add road tag" src="https://github.com/user-attachments/assets/9fe51940-4b3b-4927-9e89-12ddd98184a2" />
 
 ## SkyViewPlayer
-In this tutorial, we'll be using the a game object to represent the player, which allows the player to move horizontally with the right joystick and vertically with the left. We will use the default value for this game object except for the movement speed. We will change  the movement speed to make it faster. To do this, inspect the "XR Origin (XR Rig)" game object inside the "SkyViewPlayer" game object and set the "Move Vertical" script speed to 20 and the "Move Horizontal" script speed to 20 and the rotation speed to 10.
+In this tutorial, we'll be using the a game object to represent the player, which allows the player to move horizontally with the right joystick and vertically with the left. We will use the default value for this game object except for the movement speed. We will change  the movement speed to make it faster. To do this, inspect the "Locomotion" game object inside the "SkyViewPlayer" game object and set the "Move Vertical" script speed to 20 and the "Move Horizontal" script speed to 20 and the rotation speed to 10.
 
-![SkyViewPlayer](https://github.com/user-attachments/assets/d4ebb26a-ab62-4366-b2fe-446142333881)
+!
+<img width="1250"  alt="Locomotion" src="https://github.com/user-attachments/assets/894aa50e-5071-48a0-a429-f5b12a972449" />
 
 ## Test of the model
-The model can be launched in different ways: from a headset/directly from unity in play mode - with/without middleware. The middleware makes it possible to better manage the connections between GAMA and Unity and is mandatory in the context of a multi-player game. It is thus recommended to use it.
+The model can be launched in different ways: either from a headset or directly from Unity in Play mode. If the model is launched in Unity’s Play mode, a simulator can be used to move the player and interact with objects.
 
 all the information about running model can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/Running-a-model-game).
 
