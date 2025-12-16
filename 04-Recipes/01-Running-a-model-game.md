@@ -15,10 +15,15 @@ Note that when the SIMPLE tool generates a VR Gaml file, it also produces two ad
 ## From Unity
 To run the model/game from Unity, follow the following steps:
 1. Run GAMA 
-2. Run the middleware
-3. Open the page: [[text](http://localhost:8000/)](http://localhost:8000/)
+
+2. Run the middleware: information about installing and running the middleware can be found [here](https://github.com/project-SIMPLE/simple.webplatform?tab=readme-ov-file#getting-started-%EF%B8%8F)
+<img width="682" alt="Capture d’écran 2025-12-16 à 13 43 35" src="https://github.com/user-attachments/assets/c214e66f-8395-43dd-9d8c-20ae274c742f" />
+
+3. Open the page: [http://localhost:8000/](http://localhost:8000/)
 4. Choose the game in the middleware interface
 
+For example, to run the game of the tutorial (Traffic and Pollution-VR.gaml), click on "Traffic and Pollution-VR".
+<img width="1454" alt="Capture d’écran 2025-12-16 à 13 45 03" src="https://github.com/user-attachments/assets/414a0309-2519-4bc6-b704-6a78f86d876d" />
 
 **5. Push on the Unity Play button**
 
