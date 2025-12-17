@@ -17,7 +17,7 @@ The Unity package includes a set of prefabs that make it easy to build a virtual
 ![Architecture](Resources/Images/Architecture.png)
 
 * For the installation of the Unity plugin for GAMA, see [here](https://github.com/project-SIMPLE/simple.toolchain/tree/Unity-6/GAMA%20Plugin).
-* For the installation of the SIMPLE Unity template, see [here](https://github.com/project-SIMPLE/simple.toolchain/tree/Unity-6/Unity%20Template)
+* For the installation of the SIMPLE Unity template, see [here](https://github.com/project-SIMPLE/simple.toolchain/tree/Unity-6/Unity%20Template%20VR#simple-unity-template)
 
 The GAMA plugin and Unity template include code examples to link GAMA and Unity, as well as 2 demos showing complete examples of virtual universes.
 
