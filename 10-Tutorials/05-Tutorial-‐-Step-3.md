@@ -72,7 +72,7 @@ Inspect "SkyViewPlayer/Camera Offset/Right Controller/Near-Far Interactor", then
 <img width="1138"  alt="CastDist" src="https://github.com/user-attachments/assets/4d05f6e7-9d5c-4eb8-8b6f-d0fe22b2e439" />
 
 The second step is to specify what will happen when the player points the ray at a route and selects it.
-Open the script Assets/Gama Provider/SimulationManagerInteraction. In this script, 3 functions control the XR-interaction: HoverEnterInteraction, HoverExitInteraction and SelectInteraction.
+Open the script Assets/Scripts/Gama Provider/SimulationManagerInteraction. In this script, 3 functions control the XR-interaction: HoverEnterInteraction, HoverExitInteraction and SelectInteraction.
 
 HoverEnterInteraction specifies what happens when the player passes over an object that can be interacted with. In the tutorial we want to change the color to blue when the ray passes over a road. So if the object the ray is hovering over has the tag "road", change its color to blue.
 
