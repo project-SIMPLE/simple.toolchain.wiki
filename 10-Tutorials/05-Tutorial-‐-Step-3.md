@@ -66,6 +66,7 @@ We're going to add an action to block a specific road (based on its name) in the
 ![TutorialGAMAUnityLinker](https://github.com/user-attachments/assets/67e61064-cbaa-4ed2-8864-77e7b511e67e)
 
 ### Modification of the Unity project
+
 The first step is to extend the ray interaction distance.
 Inspect "SkyViewPlayer/Camera Offset/Right Controller/Near-Far Interactor", then set the "Cast Distance" (in "Curve Interaction Caster/Curve Casting Settings") to 1000.
 -
@@ -130,7 +131,8 @@ SelectInteraction specifies what happens when the player selects an object (by d
 
 ![TutorialSelectInteraction](https://github.com/user-attachments/assets/d8e6ff08-cab2-48de-9cb8-3a2203f0b435)
 
-### Other types of interactions
+### Other types of interactions (not related to the tutorial, just for information)
+
 It's possible to go further in specifying interactions. In particular, it is possible to define exactly what will happen when the player uses a specific button/stick on the controller. To do this, a first step consists in defining a specific action by editing the "XRI Default Input Actions" file in "Assets/Samples/XR Interaction Tookit/2.4.3/Starter Assets". Double-click on this file to open it. Specific actions can be added afterwards. For example, in "XRI RightHand Interaction", we've added a "Main Button" action of type "Button".  In the Path, we specified that this action will be triggered by the main button on the right-hand controller.
 
 To be able to use this action, we added a SerializedField in the SimulationManager Script:
