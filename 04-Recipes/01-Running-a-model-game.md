@@ -22,8 +22,9 @@ To run the model/game from Unity, follow the following steps:
 3. Open the page: [http://localhost:8000/](http://localhost:8000/)
 4. Choose the game in the middleware interface
 
-For example, to run the game of the tutorial (Traffic and Pollution-VR.gaml), click on "Traffic and Pollution-VR".
-<img width="1454" alt="Capture d’écran 2025-12-16 à 13 45 03" src="https://github.com/user-attachments/assets/414a0309-2519-4bc6-b704-6a78f86d876d" />
+For example, to run the game of the tutorial (Traffic_model-VR.gaml), click on "traffic_model_VR".
+
+<img width="1454"  alt="Capture d’écran 2025-12-16 à 13 45 03" src="https://github.com/user-attachments/assets/b2d72c71-565a-454d-81ac-2b1e6d3342c8" />
 
 **5. Push on the Unity Play button**
 
