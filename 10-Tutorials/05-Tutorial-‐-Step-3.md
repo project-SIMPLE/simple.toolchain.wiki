@@ -69,7 +69,7 @@ We're going to add an action to block a specific road (based on its name) in the
 
 The first step is to extend the ray interaction distance.
 Inspect "SkyViewPlayer/Camera Offset/Right Controller/Near-Far Interactor", then set the "Cast Distance" (in "Curve Interaction Caster/Curve Casting Settings") to 1000.
--
+
 <img width="1138"  alt="CastDist" src="https://github.com/user-attachments/assets/4d05f6e7-9d5c-4eb8-8b6f-d0fe22b2e439" />
 
 The second step is to specify what will happen when the player points the ray at a route and selects it.
