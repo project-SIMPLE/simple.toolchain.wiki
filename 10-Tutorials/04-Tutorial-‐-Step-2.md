@@ -21,14 +21,14 @@ If no objects are assigned to the Player and Ground fields, this indicates that 
 <img width="1510" alt="issue with scene loading" src="https://github.com/user-attachments/assets/e0a33b6b-2a4d-489f-bdd1-b977fd5d8cb8" />
 
 To fix this issue:
-	1.	Save your current scene.
-	2.	Open another scene (for example: Assets/Scenes/Code Examples/Limit Player Movement).
-	3.	Reopen the scene you originally created.
+1. Save your current scene.
+2. Open another scene (for example: Assets/Scenes/Code Examples/Limit Player Movement).
+3. Reopen the scene you originally created.
 
 This process usually resolves scene import or loading errors.
 
-Additionally, verify that the connection to the middleware is properly configured by inspecting the Manager / Connection Manager object in the scene.
-Make sure that the Fixed Properties attribute is enabled; otherwise, the connection will not function correctly.
+
+Additionally, verify that the connection to the middleware is properly configured by inspecting the Manager / Connection Manager object in the scene. Make sure that the Fixed Properties attribute is enabled; otherwise, the connection will not function correctly.
 
 <img width="1466" alt="Capture d’écran 2026-01-12 à 13 59 07" src="https://github.com/user-attachments/assets/37cd909d-8c66-4e72-86f8-7b377a1deee1" />
 
