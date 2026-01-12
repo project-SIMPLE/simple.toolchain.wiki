@@ -12,6 +12,7 @@ Then select the "Main Scene - Sky View Player" template.
 
 ![Main Scene - Sky View Player](https://github.com/user-attachments/assets/6b407147-61eb-49b8-923c-1045cb040eac)
 
+Then save your current scene (choose "Save" in the "File" Menu).
 
 ### Scene Loading and Middleware Connection Verification
 
@@ -21,9 +22,8 @@ If no objects are assigned to the Player and Ground fields, this indicates that 
 <img width="1510" alt="issue with scene loading" src="https://github.com/user-attachments/assets/e0a33b6b-2a4d-489f-bdd1-b977fd5d8cb8" />
 
 To fix this issue:
-1. Save your current scene.
-2. Open another scene (for example: Assets/Scenes/Code Examples/Limit Player Movement).
-3. Reopen the scene you originally created.
+1. Open another scene (for example: Assets/Scenes/Code Examples/Limit Player Movement).
+2. Reopen the scene you originally created.
 
 This process usually resolves scene import or loading errors.
 
