@@ -12,6 +12,26 @@ Then select the "Main Scene - Sky View Player" template.
 
 ![Main Scene - Sky View Player](https://github.com/user-attachments/assets/6b407147-61eb-49b8-923c-1045cb040eac)
 
+
+### Scene Loading and Middleware Connection Verification
+
+First, ensure that the entire scene has been correctly loaded by inspecting the Manager / Game Manager object in the scene.
+If no objects are assigned to the Player and Ground fields, this indicates that the scene was not loaded properly.
+
+<img width="1510" alt="issue with scene loading" src="https://github.com/user-attachments/assets/e0a33b6b-2a4d-489f-bdd1-b977fd5d8cb8" />
+
+To fix this issue:
+	1.	Save your current scene.
+	2.	Open another scene (for example: Assets/Scenes/Code Examples/Limit Player Movement).
+	3.	Reopen the scene you originally created.
+
+This process usually resolves scene import or loading errors.
+
+Additionally, verify that the connection to the middleware is properly configured by inspecting the Manager / Connection Manager object in the scene.
+Make sure that the Fixed Properties attribute is enabled; otherwise, the connection will not function correctly.
+
+<img width="1466" alt="Capture d’écran 2026-01-12 à 13 59 07" src="https://github.com/user-attachments/assets/37cd909d-8c66-4e72-86f8-7b377a1deee1" />
+
 ## Game manager settings
 An important point to note concerns the tags used in the model, particularly those sent with the geometries: these must have already been defined in the Unity project. To define a new tag, just inspect any game object in the scene, then in "Tag", select "Add Tag". Then click on the "+" at the end of the tag list and define the new tag.
 
