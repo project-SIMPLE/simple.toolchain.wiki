@@ -79,7 +79,7 @@ HoverEnterInteraction specifies what happens when the player passes over an obje
 
 ```cs
    //Defines what happens when a ray passes over an object
-    protected override void HoverEnterInteraction(HoverExitEventArgs ev)
+    protected override void HoverEnterInteraction(HoverEnterEventArgs ev)
     {
         GameObject obj = ev.interactableObject.transform.gameObject;
         if (obj.tag.Equals("road"))
