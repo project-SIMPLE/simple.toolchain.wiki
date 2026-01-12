@@ -48,7 +48,7 @@ To simulate the behavior of a VR player directly in the Unity Editor when pressi
 
 ##### Configuration
 The movement speed of the virtual player can be adjusted in the **XR Device Simulator** inspector:
-- Modify the variables **`Keyboard X Translation`**, **`Keyboard Y Translation`**, and **`Keyboard Z Translation`**.
+- Modify the variables **`Keyboard X Translate Speed`**, **`Keyboard Y Translate Speed`**, and **`Keyboard Z Translate Speed`** in _Sensivity_.
 
 
 For example, setting these values to **20** provides faster movement.
