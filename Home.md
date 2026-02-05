@@ -21,7 +21,9 @@ The Unity package includes a set of prefabs that make it easy to build a virtual
 
 The GAMA plugin and Unity template include code examples to link GAMA and Unity, as well as 2 demos showing complete examples of virtual universes.
 
-The documentation concerning the running of models can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/01-Running-a-model-game).
+The documentation concerning the execution of models can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/01-Running-a-model-game).
+
+Information regarding the web platform that can be used to bridge the connection between a Unity application and a GAMA server can be found [here](https://doc.project-simple.eu/)
 
 ## Code Example models
 
