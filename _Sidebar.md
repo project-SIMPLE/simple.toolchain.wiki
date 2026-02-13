@@ -6,7 +6,7 @@
 
 ## Recipes
 1. [Installing Unity](Unity-Installation-Guide)
-2. [Unity Interfaces](Unity-Interface-Basics)
+2. [Unity Interfaces](Unity‐Interface‐Basics)
 3. [Running a VR Experience](01-Running-a-model-game)
 4. [Debugging with VR Headset](02-Debugging)
 5. [Grabbing objects](03-GrabbingObjects)
