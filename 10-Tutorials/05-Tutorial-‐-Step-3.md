@@ -88,14 +88,26 @@ Since we are in "Sky View," the default interaction ray might be too short to re
 ### B. Programming the Interaction
 We need to modify the C# script that handles what happens when the ray hits an object.
 
-How to open the code:
+**How to open the code:**
+You have two ways to access the script:
 
-1. In the **Unity Project Window** (bottom panel), navigate to the folder: `Assets` > `Scripts` > `Gama Provider`.
-1. **Double-click** the script: `SimulationManagerInteraction.cs`.
+**1. Via Inspector:**
+* Select the Manager (or Game Manager) object in the Hierarchy.
+* In the Inspector, locate the **Simulation Manager Interaction** component.
+* **Double-click** on the Script field (where it says `SimulationManagerInteraction.cs`).
+
 <img width="1550"  alt="Capture d’écran 2026-02-13 à 13 40 36" src="https://github.com/user-attachments/assets/1be072d7-78e8-4275-a33e-8c7c0683fdee" />
+
+**2. Via Project Window( Alternative):**
+* In the **Unity Project Window** (bottom panel), navigate to the folder: `Assets` > `Scripts` > `Gama Provider`.
+* **Double-click** the script: `SimulationManagerInteraction.cs`.
+
+Unity opens Visual Studio, allowing you to edit the script.
+
 <img width="1840"  alt="Capture d’écran 2026-02-13 à 13 40 52" src="https://github.com/user-attachments/assets/ae76f090-7bcc-4aba-9692-08bd65addb3d" />
 
-Modify the following three methods inside the script:
+
+**Modify the following three methods inside the script:**
 
 **1. Hover Enter (Pointer enters the road)**
 
