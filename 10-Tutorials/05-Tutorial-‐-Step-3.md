@@ -29,6 +29,8 @@ species road {
     }
 }
 ```
+![TutorialGAMARoad](https://github.com/user-attachments/assets/2b5a2e04-80cc-4e81-83d0-195a65573437)
+
 
 ### B. Update Traffic Logic
 **File**: `Traffic and Pollution.gaml`(Global Section)
@@ -48,12 +50,16 @@ reflex update_road_speed {
 
 ℹ️ This logic uses a conditional operator (`condition ? true_value : false_value`). If blocked is true, it applies the `100,000` multiplier; otherwise, it keeps the original weight.
 
+![TutorialGAMAGlobal](https://github.com/user-attachments/assets/bd7460c4-3f1d-480e-8773-c9ebd3e5eec8)
+
 ### C. Enable Live Updates
 **File**: Traffic and Pollution.gaml (Experiment Section)
 
 To visualize the color change in GAMA's display, we must enable the refresh rate for the road species.
 
 Find the line `species road refresh: false;` and change it to `species road refresh: true;`.
+
+![TutorialGAMADisplay](https://github.com/user-attachments/assets/e3b2beac-213e-496b-aa69-818267e4c954)
 
 ### D. Update Traffic and Pollution-VR.gaml
 We need to add an action that Unity will trigger to toggle the blocked state.
@@ -72,6 +78,8 @@ We need to add an action that Unity will trigger to toggle the blocked state.
         }
     }
 ```
+
+![TutorialGAMAUnityLinker](https://github.com/user-attachments/assets/67e61064-cbaa-4ed2-8864-77e7b511e67e)
 
 ## 2. Unity Project Modifications
 Now, let's configure Unity to interact with these new GAMA features.
