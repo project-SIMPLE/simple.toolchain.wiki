@@ -111,6 +111,11 @@ Unity opens Visual Studio, allowing you to edit the script.
 
 **1. Hover Enter (Pointer enters the road)**
 
+**Description:**
+This method triggers when the VR pointer **starts touching** an object. It provides immediate visual feedback to the user.
+* It checks if the object is tagged as a `"road"`.
+* It changes the color to **Blue** to indicate interaction is possible.
+
 ```C#
 protected override void HoverEnterInteraction(HoverEnterEventArgs ev)
 {
@@ -121,6 +126,12 @@ protected override void HoverEnterInteraction(HoverEnterEventArgs ev)
 ```
 
 **2. Hover Exit (Pointer leaves the road)**
+
+**Description:**
+This method triggers when the VR pointer **leaves** the object. It resets the color based on the object's logic state.
+* It checks if the road is currently in the `SelectedObjects` list (meaning it is blocked).
+* If **Selected (Blocked)**: It turns **Red**.
+* If **Not Selected (Free)**: It reverts to default **Gray**.
 
 ```C#
 protected override void HoverExitInteraction(HoverExitEventArgs ev)
@@ -135,6 +146,12 @@ protected override void HoverExitInteraction(HoverExitEventArgs ev)
 ```
 
 **3. Select Interaction (Clicking the Trigger)**
+
+**Description:**
+This method triggers when the user presses the **Trigger button** while pointing at an object. It handles the main logic.
+* **Cooldown:** Checks `remainingTime` to prevent accidental double-clicks.
+* **GAMA Communication:** Asks GAMA to trigger the `block_road` action with the road's ID.
+* **Local State:** Toggles the road's status in the `SelectedObjects` list and updates the color immediately.
 
 ```C#
 protected override void SelectInteraction(SelectEnterEventArgs ev)
