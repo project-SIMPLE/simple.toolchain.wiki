@@ -8,7 +8,7 @@ This tutorial shows how to build a complete virtual environment with interaction
 
 
 ## Requirements
-* [GAMA 2025-06](https://gama-platform.org/download) and the [Unity Plugin for GAMA](https://github.com/project-SIMPLE/simple.toolchain/tree/Unity-6/GAMA%20Plugin). Information about the installation of the plugin can be found [here](https://gama-platform.org/wiki/InstallingPlugins)
+* [GAMA 2025-06](https://gama-platform.org/download) and the Unity Plugin for GAMA. Information about the installation of the plugin can be found [here](https://github.com/project-SIMPLE/simple.toolchain/tree/Unity-6/GAMA%20Plugin).
 * Unity 6.3. Information about the installation of Unity can be found [here](https://github.com/project-SIMPLE/simple.toolchain/wiki/Unity-Installation-Guide). 
 
 ## Steps
