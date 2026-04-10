@@ -2,8 +2,8 @@
 
 ## 📋 Prerequisites
 Before starting this tutorial, please ensure:
-* You have correctly installed Unity and the required modules: **[Installation Guide](Unity-Installation-Guide)**.
-* You are familiar with the editor's layout: **[Unity Interface Basics](Unity-Interface-Basics)**.
+* You have correctly installed Unity and the required modules: **[Installation Guide](https://github.com/project-SIMPLE/simple.toolchain/wiki/Unity-Installation-Guide)**.
+* You are familiar with the editor's layout: **[Unity Interface Basics](https://github.com/project-SIMPLE/simple.toolchain/wiki/Unity%E2%80%90Interface%E2%80%90Basics)**.
 
 ---
 
