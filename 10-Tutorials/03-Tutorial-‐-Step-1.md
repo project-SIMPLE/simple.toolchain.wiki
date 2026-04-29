@@ -70,7 +70,7 @@ Then choose a name for the new properties. For the road species, we will keep th
 <img width="820" alt="Wizard-Properties-Add-Road" src="https://github.com/user-attachments/assets/d4068eca-4965-4d0b-8ce3-a4e81a2e21dc" />
 
 
-The roads will only be sent at the initialization of the game, thus, we uncheck "Update every" to make it static. For _Aspect_, as we want to represent road geometries and not use a prefab, choose for "Uses" "The geometries of the agents in GAMA". We keep the default color (gray), and the default height/depth (1 #m). We will not use a particular material for these agents, so we let the _material_ field empty. As we want to represent roads as surfaces rather than lines, we add a buffer of 2m buffer around them. To do this, we need to fill the _Buffer_ field with "3.0".
+The roads will only be sent at the initialization of the game, thus, we uncheck "Update every" to make it static. For _Aspect_, as we want to represent road geometries and not use a prefab, choose for "Uses" "The geometries of the agents in GAMA". We keep the default color (gray), and the default height/depth (1 #m). We will not use a particular material for these agents, so we let the _material_ field empty. As we want to represent roads as surfaces rather than lines, we add a buffer of 3m buffer around them. To do this, we need to fill the _Buffer_ field with "3.0".
 
 As we want to interact with the roads using the ray interaction, in _Interaction_ check the box _has a collider_ and _is interactable_.
 
