@@ -14,7 +14,7 @@ To start the game creation process, first clone or download the **[Simple Unity 
 
 1.  Unzip the archive.
 2.  Open **Unity Hub**.
-3.  Click the **Add** button and select the unzipped `Unity Template` folder. Note: Make sure to import the Unity Template folder (located inside simple.toolchain-Unity) and not the simple.toolchain-Unity folder itself.
+3.  Click the **Add** button and select the unzipped `Unity Template` folder. **Note**: Make sure to import the _Unity Template_ folder (located inside _simple.toolchain-Unity-6_) and not the _simple.toolchain-Unity-6_ folder itself.
 
 <img width="1282" alt="Unity Hub Add Project" src="https://github.com/user-attachments/assets/bb7eda8a-cd5c-462c-831b-2158c6a39d95" />
 
