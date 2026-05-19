@@ -1,6 +1,6 @@
 # [New documentation](https://doc.project-simple.eu/)
 
-## [Home](Home.old)
+## [Home (old)](Home.old)
 
 ## [SIMPLE Tools](01-SimpleTools)
 1. [Importing data from GAMA to Unity](02-Importing-Data-from-GAMA)
